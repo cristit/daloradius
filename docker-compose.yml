@@ -103,7 +103,7 @@ services:
       radius:
         condition: service_healthy
     ports:
-      - '80:80'
+      - '8096:80'
       - '${DALORADIUS_OPERATORS_BIND:-127.0.0.1:8000}:8000'
     environment:
       - TZ=${TZ:-Europe/Vienna}
