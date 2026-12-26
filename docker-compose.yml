@@ -103,8 +103,8 @@ services:
       radius:
         condition: service_healthy
     ports:
-      - '8096:80'
-      - '${DALORADIUS_OPERATORS_BIND:-127.0.0.1:8000}:8000'
+      - '${DALORADIUS_USERS_PORT:-8081}:80'
+      - '${DALORADIUS_ADMIN_PORT:-8001}:8000'
     environment:
       - TZ=${TZ:-Europe/Vienna}
       - MYSQL_HOST=radius-mysql
